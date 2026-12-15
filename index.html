@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Una carta para ti</title>
+<meta name="claude:search" content="Sobre guinda con sello de cera dorado en forma de corazón. Al tocarlo se abre la solapa y una carta crece en el centro de la pantalla dejando margen alrededor. Parecido a una invitación o carta de amor animada.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="scene" id="scene">
+  <div class="letter" id="letter" aria-live="polite">
+    <div class="inner">
+      <h1>Para ti, mi niña</h1>
+      <p>Me gustás.</p>
+      <p>Osea, wow, digo, no me gustás como se gustan las personas de ahora (muy horrible la vdd). Me gustás, pero de verdad, no para ratos, me gustás para siempre. Me gusta lo que veo en ti con mis ojos, me gusta que seas tú... tú y no otra.</p>
+      <p>Me gustás tanto como para asumir las consecuencias de enamorarme: haces que mi mundo sea hermoso y que mis problemas desaparezcan cuando estoy contigo. Además, me encantaría saber tus miedos, tus gustos, tus metas, todo.</p>
+      <p>Quiero verte feliz, porque cuando sonríes... no sé quién de los dos es más feliz y tambien, porque no quiero que la persona que me está haciendo feliz, esté triste.</p>
+      <p>Yo te voy amar cada día de mi vida, entre sonrisas, entre llantos. Yo te voy amar de cualquier manera posible, si es necesario me las invento, te voy amar en tus días buenos, pero también te amaré mucho más en tus días malos si es necesario. Yo te voy amar de la manera más sincera.</p>
+      <p>Yo te voy amar porque tú me haces sentir bien, porque me haces muuuuuuuuuuuuy feliz, yo te amaré por siempre.</p>
+      <div class="firma">Con cariño, tu novio que te aprecia demasiado</div>
+      <button class="cerrar" id="cerrar" type="button">Guardar carta</button>
+    </div>
+  </div>
+
+  <button class="envelope" id="envelope" type="button" aria-label="Abrir el sobre">
+    <div class="back"></div>
+    <div class="sides"></div>
+    <div class="flap"></div>
+    <div class="seal">
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <defs>
+          <radialGradient id="g" cx="35%" cy="30%" r="80%">
+            <stop offset="0" stop-color="#f3d27a"/><stop offset=".6" stop-color="#d4a53a"/><stop offset="1" stop-color="#9a6f1a"/>
+          </radialGradient>
+        </defs>
+        <path d="M50 88 C10 58 6 34 24 22 C36 14 46 20 50 30 C54 20 64 14 76 22 C94 34 90 58 50 88Z"
+              fill="url(#g)" stroke="#8a6416" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M50 76 C22 54 20 38 31 31 C39 26 46 30 50 38 C54 30 61 26 69 31 C80 38 78 54 50 76Z"
+              fill="none" stroke="#8a6416" stroke-width="1.6" opacity=".55"/>
+        <path d="M33 34 C37 30 42 31 44 34" fill="none" stroke="#fff3c4" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+      </svg>
+    </div>
+    <div class="hint">Toca para abrir</div>
+  </button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
